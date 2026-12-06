@@ -141,6 +141,7 @@ figure{margin:0}
 .case-nav{border-top:1px solid #e6e6e6}
 .case-nav .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--space);padding-top:var(--space);padding-bottom:calc(var(--space)*1.5)}
 .case-nav a{display:inline-flex;align-items:center;gap:14px;text-decoration:none;color:var(--text);max-width:100%}
+.case-nav .next{margin-left:auto;text-align:right}
 .case-nav .label{font-weight:700;color:var(--link)}
 .case-nav a:hover .label{text-decoration:underline}
 .case-nav .prev svg{transform:scaleX(-1)}
