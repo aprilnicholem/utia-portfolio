@@ -10,7 +10,7 @@
   --step-4:clamp(2.074rem,1.461rem + 2.613vw,3.552rem);
   --space:clamp(1.25rem,.9rem + 1.5vw,2.25rem);
   --orange:#FF8200; --gray:#4B4B4B; --text:#2b2b2b; --body:#3d3d3d;
-  --light:#f5f5f5; --link:#1A73C5;
+  --light:#f5f5f5; --link:#1565B0;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
